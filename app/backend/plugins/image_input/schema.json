@@ -1,0 +1,10 @@
+{
+  "id": "image_input",
+  "name": "Image Input",
+  "category": "Input",
+  "inputs": [],
+  "outputs": [{ "name": "image", "type": "image" }],
+  "fields": [
+    { "key": "path", "label": "Image Path", "type": "text", "default": "" }
+  ]
+}

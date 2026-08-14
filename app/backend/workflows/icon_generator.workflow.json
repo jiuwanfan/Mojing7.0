@@ -1,0 +1,16 @@
+{
+  "name": "Icon Generator",
+  "variables": {
+    "character": "Knight",
+    "style": "Pixel Art"
+  },
+  "nodes": [
+    { "id": "text_1", "type": "text_input", "position": { "x": 120, "y": 160 }, "data": { "params": { "text": "Create a {{style}} game icon for {{character}}" } } },
+    { "id": "gemini_1", "type": "gemini_text", "position": { "x": 440, "y": 120 }, "data": { "params": { "model": "gemini-2.5-pro", "system_prompt": "Turn the request into a concise image prompt.", "temperature": 0.7, "max_tokens": 1024 } } },
+    { "id": "image_1", "type": "gpt_image_2_all", "position": { "x": 780, "y": 150 }, "data": { "params": { "size": "1024x1024", "style": "game-icon", "prompt": "Generate a game icon." } } }
+  ],
+  "edges": [
+    { "id": "e1", "source": "text_1", "target": "gemini_1", "sourceHandle": "text", "targetHandle": "prompt" },
+    { "id": "e2", "source": "gemini_1", "target": "image_1", "sourceHandle": "text", "targetHandle": "user_prompt" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "agnes_video",
+  "name": "Agnes-video-v2.0",
+  "category": "Video",
+  "inputs": [
+    { "name": "system_prompt", "type": "text" },
+    { "name": "user_prompt", "type": "text" },
+    { "name": "image_url", "type": "text" },
+    { "name": "image", "type": "image" }
+  ],
+  "outputs": [{ "name": "video", "type": "video" }],
+  "fields": [
+    { "key": "model", "label": "Model", "type": "select", "options": ["agnes-video-v2.0"], "default": "agnes-video-v2.0" },
+    { "key": "mode", "label": "Mode", "type": "select", "options": ["text_to_video", "image_to_video"], "default": "text_to_video" },
+    { "key": "width", "label": "Width", "type": "number", "default": 1152 },
+    { "key": "height", "label": "Height", "type": "number", "default": 768 },
+    { "key": "num_frames", "label": "Frames", "type": "select", "options": ["81", "121", "241", "441"], "default": "121" },
+    { "key": "frame_rate", "label": "FPS", "type": "select", "options": ["24", "30"], "default": "24" },
+    { "key": "image_url", "label": "Image URL", "type": "text", "default": "" },
+    { "key": "negative_prompt", "label": "Negative Prompt", "type": "textarea", "default": "" },
+    { "key": "seed", "label": "Seed", "type": "number", "default": "" },
+    { "key": "poll_timeout", "label": "Poll Timeout", "type": "number", "default": 220 }
+  ]
+}

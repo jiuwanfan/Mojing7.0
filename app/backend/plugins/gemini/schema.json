@@ -1,0 +1,19 @@
+{
+  "id": "gemini_text",
+  "name": "Gemini",
+  "category": "LLM",
+  "inputs": [{ "name": "prompt", "type": "text" }],
+  "outputs": [{ "name": "text", "type": "text" }],
+  "fields": [
+    {
+      "key": "model",
+      "label": "Model",
+      "type": "select",
+      "options": ["gemini-2.5-flash-lite"],
+      "default": "gemini-2.5-flash-lite"
+    },
+    { "key": "system_prompt", "label": "System Prompt", "type": "textarea", "default": "You are a senior game art prompt engineer." },
+    { "key": "temperature", "label": "Temperature", "type": "number", "default": 0.7 },
+    { "key": "max_tokens", "label": "Max Tokens", "type": "number", "default": 2048 }
+  ]
+}

@@ -1,0 +1,224 @@
+.ds-button,
+.ds-icon-button,
+.ds-tab {
+  appearance: none;
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+  transition:
+    background-color var(--motion-fast) ease,
+    border-color var(--motion-fast) ease,
+    color var(--motion-fast) ease,
+    box-shadow var(--motion-fast) ease,
+    transform var(--motion-fast) ease;
+}
+
+.ds-button {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  padding: 0 var(--space-3);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-sm);
+  white-space: nowrap;
+}
+
+.ds-button svg,
+.ds-icon-button svg,
+.ds-tab svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+}
+
+.ds-button--compact { height: var(--control-height-compact); }
+.ds-button--sm { height: var(--control-height-sm); }
+.ds-button--md { height: var(--control-height-md); }
+.ds-button--lg { height: var(--control-height-lg); padding-inline: var(--space-4); font-size: var(--font-size-md); }
+
+.ds-button--primary {
+  border-color: var(--color-brand-600);
+  background: var(--color-brand-600);
+  color: #fff;
+}
+
+.ds-button--primary:hover { border-color: var(--color-brand-700); background: var(--color-brand-700); }
+.ds-button--primary:active { transform: translateY(1px); }
+
+.ds-button--secondary {
+  border-color: var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+}
+
+.ds-button--secondary:hover {
+  border-color: var(--color-border-strong);
+  background: var(--color-surface-subtle);
+  color: var(--color-text-primary);
+}
+
+.ds-button--ghost { background: transparent; color: var(--color-text-secondary); }
+.ds-button--ghost:hover { background: var(--color-surface-subtle); color: var(--color-text-primary); }
+
+.ds-button--danger {
+  border-color: var(--color-danger);
+  background: var(--color-danger);
+  color: #fff;
+}
+
+.ds-button--danger:hover { filter: brightness(0.92); }
+
+.ds-button:disabled,
+.ds-icon-button:disabled,
+.ds-tab:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  transform: none;
+}
+
+.ds-icon-button {
+  display: inline-grid;
+  width: var(--icon-button-default);
+  height: var(--icon-button-default);
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+}
+
+.ds-icon-button--compact {
+  width: var(--icon-button-compact);
+  height: var(--icon-button-compact);
+}
+
+.ds-icon-button--ghost { border-color: transparent; background: transparent; }
+.ds-icon-button:hover { background: var(--color-surface-subtle); color: var(--color-text-primary); }
+.ds-icon-button--danger:hover { border-color: color-mix(in srgb, var(--color-danger) 35%, transparent); background: var(--color-danger-soft); color: var(--color-danger); }
+
+.ds-modal-overlay {
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+  background: rgba(15, 23, 42, 0.24);
+  backdrop-filter: blur(2px);
+  animation: ds-overlay-in var(--motion-medium) ease both;
+}
+
+.ds-modal {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  box-shadow: var(--shadow-lg);
+  animation: ds-modal-in var(--motion-medium) var(--motion-ease) both;
+}
+
+.ds-modal.settings-modal {
+  background: var(--color-bg);
+}
+
+.ds-modal .settings-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ds-modal .settings-modal-close {
+  margin: -6px -4px -6px var(--space-4);
+}
+
+.ds-modal.prompt-editor-modal {
+  border-color: var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-lg);
+}
+
+.ds-modal-overlay.prompt-editor-backdrop { padding: 48px; }
+
+.ds-tabs {
+  display: flex;
+  align-items: end;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ds-tab {
+  position: relative;
+  display: inline-flex;
+  min-height: var(--control-height-md);
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  padding: 0 var(--space-3);
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+.ds-tab:hover { background: var(--color-surface-subtle); color: var(--color-text-primary); }
+.ds-tab[aria-selected="true"] { border-bottom-color: var(--color-brand-500); color: var(--color-brand-600); }
+
+.settings-tab-panel { min-height: 0; }
+
+.ds-form-field { display: grid; min-width: 0; gap: var(--space-1); }
+.ds-form-field__label { color: var(--color-text-secondary); font-size: var(--font-size-sm); font-weight: var(--font-weight-medium); }
+.ds-form-field__required { color: var(--color-danger); }
+.ds-form-field__hint { color: var(--color-text-tertiary); font-size: var(--font-size-xs); line-height: var(--line-height-xs); }
+.ds-form-field__error { color: var(--color-danger); font-size: var(--font-size-xs); line-height: var(--line-height-xs); }
+
+.ds-modal .settings-api-input,
+.ds-modal textarea,
+.ds-modal select {
+  border-color: var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+}
+
+.ds-modal .settings-api-input:focus,
+.ds-modal textarea:focus,
+.ds-modal select:focus {
+  border-color: var(--color-brand-500);
+  box-shadow: var(--focus-ring);
+  outline: none;
+}
+
+.ds-button.settings-directory-button,
+.ds-button.settings-save-button,
+.ds-button.prompt-editor-save {
+  border-color: var(--color-brand-600);
+  background: var(--color-brand-600);
+  color: #fff;
+}
+
+.ds-button.settings-cancel-button { min-width: 72px; }
+
+@keyframes ds-overlay-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes ds-modal-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (max-width: 680px) {
+  .ds-modal-overlay { padding: var(--space-4); }
+  .ds-modal-overlay.prompt-editor-backdrop { padding: var(--space-4); }
+}

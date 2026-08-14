@@ -1,0 +1,118 @@
+:root {
+  color-scheme: light;
+
+  /* Surfaces and borders */
+  --color-bg: #fafbfc;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f5f8fa;
+  --color-surface-active: #edf4f6;
+  --color-border: #dce4e9;
+  --color-border-strong: #c8d3da;
+
+  /* Text */
+  --color-text-primary: #172033;
+  --color-text-secondary: #526273;
+  --color-text-tertiary: #718096;
+  --color-text-disabled: #9aa7b5;
+
+  /* Brand and semantic states */
+  --color-brand-500: #20b8b0;
+  --color-brand-600: #0f766e;
+  --color-brand-700: #115e59;
+  --color-brand-soft: #eaf8f7;
+  --color-info: #3b82d6;
+  --color-info-soft: #eff6ff;
+  --color-success: #1f9d61;
+  --color-success-soft: #ecfdf5;
+  --color-warning: #c97812;
+  --color-warning-soft: #fff7ed;
+  --color-danger: #d94a4a;
+  --color-danger-soft: #fef2f2;
+
+  /* Typography */
+  --font-family-sans: Inter, "Microsoft YaHei UI", "PingFang SC", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-family-mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 28px;
+  --line-height-xs: 16px;
+  --line-height-sm: 18px;
+  --line-height-md: 20px;
+  --line-height-lg: 24px;
+  --line-height-xl: 28px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 600;
+  --font-weight-bold: 700;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* Shape and controls */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 999px;
+  --control-height-compact: 28px;
+  --control-height-sm: 32px;
+  --control-height-md: 36px;
+  --control-height-lg: 40px;
+  --icon-button-compact: 28px;
+  --icon-button-default: 32px;
+
+  /* Depth, focus and motion */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.1);
+  --shadow-lg: 0 20px 56px rgba(15, 23, 42, 0.16);
+  --focus-ring: 0 0 0 3px rgba(32, 184, 176, 0.22);
+  --motion-fast: 120ms;
+  --motion-medium: 180ms;
+  --motion-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Compatibility aliases. Existing screens can migrate incrementally. */
+  --mj-bg: var(--color-bg);
+  --mj-panel: var(--color-surface);
+  --mj-panel-soft: var(--color-surface-subtle);
+  --mj-panel-tint: var(--color-brand-soft);
+  --mj-line: var(--color-border);
+  --mj-line-strong: var(--color-border-strong);
+  --mj-text: var(--color-text-primary);
+  --mj-muted: var(--color-text-secondary);
+  --mj-subtle: var(--color-text-tertiary);
+  --mj-teal: var(--color-brand-500);
+  --mj-teal-strong: var(--color-brand-600);
+  --mj-blue: var(--color-info);
+  --mj-green: var(--color-success);
+  --mj-amber: var(--color-warning);
+  --mj-red: var(--color-danger);
+  --mj-shadow-sm: var(--shadow-sm);
+  --mj-shadow-md: var(--shadow-md);
+  --mj-shadow-lg: var(--shadow-lg);
+  --mj-ease: var(--motion-ease);
+  --mj-fast: var(--motion-fast);
+  --mj-med: var(--motion-medium);
+
+  --mj-flat-accent: var(--color-brand-500);
+  --mj-flat-accent-hover: var(--color-brand-600);
+  --mj-flat-accent-active: var(--color-brand-700);
+  --mj-flat-accent-soft: var(--color-brand-soft);
+  --mj-flat-blue: var(--color-info);
+  --mj-flat-green: var(--color-success);
+  --mj-flat-red: var(--color-danger);
+  --mj-flat-amber: var(--color-warning);
+  --mj-flat-bg: var(--color-bg);
+  --mj-flat-surface: var(--color-surface);
+  --mj-flat-surface-hover: var(--color-surface-subtle);
+  --mj-flat-surface-active: var(--color-surface-active);
+  --mj-flat-line: var(--color-border);
+  --mj-flat-line-strong: var(--color-border-strong);
+  --mj-flat-text: var(--color-text-primary);
+  --mj-flat-muted: var(--color-text-secondary);
+}

@@ -1,0 +1,10 @@
+{
+  "id": "text_input",
+  "name": "Text Input",
+  "category": "Input",
+  "inputs": [],
+  "outputs": [{ "name": "text", "type": "text" }],
+  "fields": [
+    { "key": "text", "label": "Text", "type": "textarea", "default": "" }
+  ]
+}

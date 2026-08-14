@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Secrets
+.env
+app/.env
+app/backend/.env
+
+# Build output
+app/frontend/dist/
+release/
+
+# Runtime data
+app/backend/db/
+app/backend/outputs/
+app/backend/inputs/
+app/backend/api_config.json
+data/
+.mojing-data-location.json
+.mojing-desktop-helper.json
+
+# Logs and caches
+*.log
+*.out.log
+*.err.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.audit/
+.rollback/
+
+# Local tools and OS files
+.tools/
+.DS_Store
+Thumbs.db
